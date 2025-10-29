@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>戒壇堂 四天王像の魅力</title>
+    
+
+<script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Interフォントを適用 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* 最も濃い背景色 */
+        }
+        
+        /* 情熱のホストカラー定義 */
+        :root {
+            --color-passion: #CC0033; /* 深紅 (情熱) */
+            --color-gold: #FFD700;    /* ゴールド (豪華さ) */
+            --color-dark: #0A0A0A;    /* 超ダーク */
+            --color-light: #FFFAEB;   /* クリーミーホワイト */
+        }
+
+        /* 超キラキラアニメーションの定義 (速度を上げて激しく点滅) */
+        @keyframes sparkle-extreme {
+            0% {
+                /* 初期状態: 強い光 */
+                text-shadow: 0 0 5px var(--color-passion), 0 0 15px #fff, 0 0 25px var(--color-gold);
+                color: var(--color-light);
+            }
+            33% {
+                /* 中間点1: 一瞬の閃光 */
+                text-shadow: 0 0 8px var(--color-passion), 0 0 20px var(--color-light), 0 0 30px var(--color-gold);
+            }
+            66% {
+                /* 中間点2: 最大の輝き */
+                text-shadow: 0 0 12px var(--color-passion), 0 0 30px #ffffff, 0 0 50px var(--color-gold), 0 0 60px var(--color-light);
+                color: #ffffff; 
+            }
+            100% {
+                /* 終了状態: 初期状態に戻る */
+                text-shadow: 0 0 5px var(--color-passion), 0 0 15px #fff, 0 0 25px var(--color-gold);
+                color: var(--color-light);
+            }
+        }
+        
+        /* 主要な見出しにアニメーションを適用 (さらに速い0.4秒) */
+        .sparkle-heading {
+            animation: sparkle-extreme 0.4s infinite alternate; 
+            color: var(--color-light) !important; 
+        }
+        
+        /* カードデザイン */
+        .card-bg {
+            background-color: var(--color-dark);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 3px solid var(--color-gold); /* 豪華さを増すために太いゴールドの縁取り */
+        }
+        .card-bg:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 50px rgba(204, 0, 51, 0.9); /* ホバーで情熱の光沢を最大に増す */
+        }
+
+        /* リンクボタンのカスタマイズ */
+        .host-button {
+            background-color: var(--color-passion); 
+            text-shadow: 0 0 8px var(--color-light), 0 0 15px var(--color-gold); /* ボタンも強く光らせる */
+        }
+        .host-button:hover {
+            background-color: #A30029; 
+        }
+
+        /* 画像コンテナのスタイル */
+        .image-container-h {
+            min-height: 20rem; 
+            max-height: 100%; 
+        }
+        
+        .image-container-h img {
+            max-height: 100%; 
+            width: auto; 
+            display: block;
+            margin: auto; 
+            object-fit: contain; 
+        }
+        
+        /* テキストカラーの定義 */
+        .text-passion { color: var(--color-passion); }
+        .text-gold { color: var(--color-gold); }
+        .text-light { color: var(--color-light); }
+        
+        /* ヒーローセクションの背景画像 */
+        .hero-bg {
+            background-image: url('https://i.postimg.cc/k5wYnjdc/IMG-8308.jpg'); /* 新しい背景画像をセット */
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+
+    
+
+<header class="relative overflow-hidden pt-20 pb-16 md:pt-32 md:pb-24 hero-bg">
+        
+
+<div class="absolute inset-0 bg-black opacity-70"></div>
+        <div class="relative max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold leading-tight mb-4 sparkle-heading">
+                戒壇堂 四天王像の魅力
+            </h1>
+            <p class="text-xl sm:text-2xl text-gold font-bold max-w-3xl mx-auto border-b-4 border-passion pb-2">
+                姫、この輝きを御覧ください。「天平の歴史が生んだ」、「力強い守護神（ガーディアン）」たちの芸術的な迫力に酔いしれて。
+            </p>
+            <a href="#introduction" class="mt-8 inline-block px-8 py-3 host-button text-light font-black rounded-full shadow-2xl transition duration-300 transform hover:scale-105">
+                詳細を見る
+            </a>
+        </div>
+    </header>
+
+    
+
+<section id="introduction" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-center mb-12 sparkle-heading">
+                天平の傑作、その背景
+            </h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <div class="bg-gray-800 rounded-xl p-6 text-light card-bg border-2 border-passion">
+                        <h3 class="text-2xl font-black mb-4 sparkle-heading text-shadow-lg">戒壇堂（戒壇院）とは？</h3>
+                        <p class="mb-4 text-light font-medium">
+                            姫、まずはこの場所の格を知っていただきたい。戒壇堂とは、僧侶への昇格儀式「授戒」を執り行う、格調高き殿堂。聖武天皇というビッグネームが創建した、歴史の重みが詰まったVIPルームですよ。
+                        </p>
+                        <p class="text-light font-medium">
+                            そこに鎮座する彼らは、国家と仏法を守り抜く「最強のバディ」。そのオーラと美しさは、まさに「国宝級の輝き」。
+                        </p>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="h-64 md:h-96 rounded-xl bg-gray-700 flex items-center justify-center text-gold font-bold text-lg border-4 border-dashed border-passion">
+                        
+
+<img src="https://i.postimg.cc/k5wYnjdc/IMG-8308.jpg" 
+                             alt="戒壇堂の遠景画像" 
+                             class="max-w-full h-full object-cover rounded-xl"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x320/1f2937/d1d5db?text=Image+Loading+Failed';"
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+<section class="py-16 md:py-24 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-center mb-12 sparkle-heading">
+                仏法を守り抜く最強の武神たち 〜Princessの安らぎ、俺たちが護ります〜
+            </h2>
+            <div class="text-center mb-10 text-gold font-bold max-w-4xl mx-auto">
+                四天王は、世界の中心「須弥山」の四隅を預かる「四天（よてん）のキング」です。悪意から姫の心を、そして仏法を優雅に守り抜く、「甲冑を纏った最高のナイト」たちでございます。
+            </div>
+            
+            
+
+<div class="overflow-x-auto">
+                <table class="w-full text-left bg-gray-800 rounded-xl overflow-hidden min-w-[500px] border-4 border-passion">
+                    <thead class="bg-passion text-light font-black text-xl">
+                        <tr>
+                            <th class="p-4">方位</th>
+                            <th class="p-4">名前</th>
+                            <th class="p-4">主な役割</th>
+                            <th class="p-4">像の特徴（戒壇堂）</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-700 text-light hover:bg-gray-700 transition">
+                            <td class="p-4 font-black text-gold">東</td>
+                            <td class="p-4">持国天（じこくてん）</td>
+                            <td class="p-4">国を支え、守り保つ</td>
+                            <td class="p-4">静かな怒りを秘めた表情</td>
+                        </tr>
+                        <tr class="border-b border-gray-700 text-light hover:bg-gray-700 transition bg-gray-800">
+                            <td class="p-4 font-black text-gold">南</td>
+                            <td class="p-4">増長天（ぞうちょうてん）</td>
+                            <td class="p-4">人々の善行を増進させる</td>
+                            <td class="p-4">右腕を振り上げる躍動的なポーズ</td>
+                        </tr>
+                        <tr class="border-b border-gray-700 text-light hover:bg-gray-700 transition">
+                            <td class="p-4 font-black text-gold">西</td>
+                            <td class="p-4">広目天（こうもくてん）</td>
+                            <td class="p-4">全てを見通し、悪しき者を見定める</td>
+                            <td class="p-4">理知的で端正な顔立ち</td>
+                        </tr>
+                        <tr class="text-light hover:bg-gray-700 transition bg-gray-800">
+                            <td class="p-4 font-black text-gold">北</td>
+                            <td class="p-4">多聞天（たもんてん）</td>
+                            <td class="p-4">教えを広く聞く（毘沙門天）</td>
+                            <td class="p-4">片足を浮かせた軽快で力強い立ち姿</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    
+
+<section class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-center mb-16 sparkle-heading">
+                四像に宿る個性と迫力
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16">
+
+                
+
+<div class="card-bg p-6 rounded-2xl">
+                    <h3 class="text-3xl font-black mb-2 sparkle-heading">持国天 <span class="text-passion text-base font-bold">（東方の守護神）</span></h3>
+                    <p class="text-gold font-bold italic mb-4">
+                        "キャッチコピー: ⚔️【静かなる炎】 怒りは、姫を守るための決意。"
+                    </p>
+                    <div class="image-container-h rounded-lg mb-4 overflow-hidden border border-passion flex items-center justify-center">
+                        <img src="https://i.postimg.cc/g0H21QmS/IMG-8249.jpg" 
+                             alt="持国天の画像" 
+                             class="max-w-full"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x320/1f2937/d1d5db?text=Image+Loading+Failed';"
+                        >
+                    </div>
+                    <p class="text-light">
+                        わずかに開いた口元に、「静かなる激怒」を秘めた表情。姫、この像からは静けさの中にある「極限の緊張感」を感じ取っていただけるはず。このリアリティこそ、天平彫刻の真骨頂ですよ。
+                    </p>
+                    <p class="text-passion font-black mt-3">
+                        "一言メッセージ: 「俺の静かなる炎は、お前以外には向けない。」"
+                    </p>
+                </div>
+
+                
+
+<div class="card-bg p-6 rounded-2xl">
+                    <h3 class="text-3xl font-black mb-2 sparkle-heading">増長天 <span class="text-passion text-base font-bold">（南方の守護神）</span></h3>
+                    <p class="text-gold font-bold italic mb-4">
+                        "キャッチコピー: 💥【情熱のダイナミズム】 躍動する魂が、姫に勝利を導く。"
+                    </p>
+                    <div class="image-container-h rounded-lg mb-4 overflow-hidden border border-passion flex items-center justify-center">
+                         <img src="https://i.postimg.cc/vm0drsQD/IMG-8250.jpg" 
+                             alt="増長天の画像" 
+                             class="max-w-full"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x320/1f2937/d1d5db?text=Image+Loading+Failed';"
+                        >
+                    </div>
+                    <p class="text-light">
+                        右腕を天に翳す、「超ダイナミックなポーズ」。まるで今にも飛びかかりそうな躍動感は、彼が仏敵を討ち払う瞬間を切り取ったかのよう。口を結んだその威圧感は、「誰も姫に手出しさせない」という強い意志の表れです。
+                    </p>
+                    <p class="text-passion font-black mt-3">
+                        "一言メッセージ: 「俺の情熱は、お前を最高に輝かせるためにある。」"
+                    </p>
+                </div>
+
+                
+
+<div class="card-bg p-6 rounded-2xl">
+                    <h3 class="text-3xl font-black mb-2 sparkle-heading">広目天 <span class="text-passion text-base font-bold">（西方の守護神）</span></h3>
+                    <p class="text-gold font-bold italic mb-4">
+                        "キャッチコピー: 🧠【理知的な眼差し】 全てを見透かす、クールな絶対的エース。"
+                    </p>
+                    <div class="image-container-h rounded-lg mb-4 overflow-hidden border border-passion flex items-center justify-center">
+                        <img src="https://i.postimg.cc/J0Zrc2YM/IMG-8251.jpg" 
+                             alt="広目天の画像" 
+                             class="max-w-full"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x320/1f2937/d1d5db?text=Image+Loading+Failed';"
+                        >
+                    </div>
+                    <p class="text-light">
+                        四像の中でも、群を抜いて「理知的で端正な顔立ち」。腰に手を当て、堂々と佇む姿は、全てを見透かす「クールな眼差し」。天平の時代から変わらぬ、理想の美を体現していると言えるでしょう。
+                    </p>
+                    <p class="text-passion font-black mt-3">
+                        "一言メッセージ: 「俺の瞳に映るのは、お前の未来だけだ。」"
+                    </p>
+                </div>
+
+                
+
+<div class="card-bg p-6 rounded-2xl">
+                    <h3 class="text-3xl font-black mb-2 sparkle-heading">多聞天 <span class="text-passion text-base font-bold">（北方の守護神）</span></h3>
+                    <p class="text-gold font-bold italic mb-4">
+                        "キャッチコピー: 👑【絶対的王者】 財と幸福を運ぶ、指名率No.1の神。"
+                    </p>
+                    <div class="image-container-h rounded-lg mb-4 overflow-hidden border border-passion flex items-center justify-center">
+                        <img src="https://i.postimg.cc/PrV3Q5Zs/IMG-8254.jpg" 
+                             alt="多聞天の画像" 
+                             class="max-w-full"
+                             onerror="this.onerror=null; this.src='https://placehold.co/500x320/1f2937/d1d5db?text=Image+Loading+Failed';"
+                        >
+                    </div>
+                    <p class="text-light">
+                        片足を宙に浮かせる、「軽やかで力強いステップ」。特に足元で邪鬼をねじ伏せる描写からは、圧倒的なパワーを感じます。彼は、単独で「毘沙門天」としても信仰される、まさに「指名率No.1の神」ですよ。
+                    </p>
+                    <p class="text-passion font-black mt-3">
+                        "一言メッセージ: 「今夜も、お前の笑顔のために、俺が全てを支配する。」"
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+<section class="py-16 md:py-24 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-center mb-12 sparkle-heading">
+                彫刻史に残るその功績 〜彼らが刻んだ運命の物語〜
+            </h2>
+            <div class="max-w-4xl mx-auto space-y-8 text-gold font-medium">
+                
+                <div class="flex items-start space-x-4">
+                    <span class="text-4xl font-black text-passion">✨1</span>
+                    <div>
+                        <h3 class="text-xl font-black text-light mb-2 sparkle-heading">極限の写実性</h3>
+                        <p>
+                            筋肉の隆起や、命の息吹を感じさせるディテール。単なる像ではなく、「魂を宿した肉体」のリアリティ。これこそ、天平彫刻が辿り着いた「真の美」です。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <span class="text-4xl font-black text-passion">💖2</span>
+                    <div>
+                        <h3 class="text-xl font-black text-light mb-2 sparkle-heading">静と動のギャップ萌え</h3>
+                        <p>
+                            落ち着いた立ち姿の中に、今にも爆発しそうな「一瞬のエネルギー」を封じ込めているんです。重厚な甲冑（ドレスコード）と、ほとばしる情熱のコントラストが、「姫の心を掴んで離しません」。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <span class="text-4xl font-black text-passion">👑3</span>
+                    <div>
+                        <h3 class="text-xl font-black text-light mb-2 sparkle-heading">天平様式の頂点</h3>
+                        <p>
+                            中国・唐の「国際的なスタイル」を日本的な美意識と融合させ、一つの完成形へ昇華させました。彼らの存在は、仏像彫刻の歴史における「揺るぎない頂点」なのです。
+                        </p>
+                    </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+<footer class="py-8 bg-black border-t-4 border-passion">
+        <div class="max-w-7xl mx-auto px-6 text-center text-passion font-black text-lg">
+            <p>&copy; 2024 戒壇堂 四天王像 - 姫との運命的な出会いに感謝して</p>
+            <p class="text-xs mt-2 text-gold">※本サイトの情報は公開情報を元に作成された架空のデモンストレーションです。実物画像は各寺院にてご確認ください。</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
